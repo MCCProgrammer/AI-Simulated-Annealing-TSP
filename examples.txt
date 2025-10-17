@@ -1,0 +1,16 @@
+# TSP Examples File
+# Each line contains cities separated by spaces
+# Lines starting with # are comments and will be ignored
+# Empty lines are also ignored
+
+# Example 1: Small subset
+Atroeira Douro Pinhal Teixoso Ulgueira Vilar
+
+# Example 2: Medium subset  
+Cerdeira Douro Gonta Infantado Lourel Nelas Oura Quebrada Roseiral Serra Teixoso Ulgueira
+
+# Example 3: Large subset
+Belmar Cerdeira Douro Encosta Freita Gonta Horta Infantado Lourel Monte Nelas Oura Pinhal Quebrada Roseiral Serra Teixoso Ulgueira
+
+# Example 4: All cities
+all
