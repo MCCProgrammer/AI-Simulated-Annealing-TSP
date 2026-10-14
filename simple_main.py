@@ -55,7 +55,7 @@ def main():
         sys.exit(1)
     
     # Load distance matrix
-    cities, dist = read_distance_matrix("Distancias.txt")
+    cities, dist = read_distance_matrix("distances.txt")
     print(f"Loaded {len(cities)} cities")
     
     # Process file

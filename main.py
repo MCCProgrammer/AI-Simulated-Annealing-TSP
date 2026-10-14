@@ -161,7 +161,7 @@ def main():
     """Main function to run the simulated annealing algorithm on TSP"""
     
     # Read distance matrix from file
-    cities, dist = read_distance_matrix("Distancias.txt")
+    cities, dist = read_distance_matrix("distances.txt")
     print(f"Loaded TSP problem with {len(cities)} cities")
     print(f"Available cities: {', '.join(cities)}")
     print()
@@ -268,7 +268,7 @@ def test_examples():
     """Test the algorithm with the specified examples"""
     
     # Read full distance matrix
-    cities, dist = read_distance_matrix("Distancias.txt")
+    cities, dist = read_distance_matrix("distances.txt")
     
     # Define test examples as specified in the requirements
     examples = {
@@ -314,7 +314,7 @@ def test_examples():
 
 def search():
     """Demonstrate distance matrix operations"""
-    dm = read_distance_matrix("Distancias.txt")
+    dm = read_distance_matrix("distances.txt")
     print("[INFO] All distance matrix:")
     show_distances(dm)
     

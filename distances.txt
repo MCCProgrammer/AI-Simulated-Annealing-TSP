@@ -1,4 +1,4 @@
-Distancias  Atroeira
+Distances  Atroeira
 Belmar      383 Belmar
 Cerdeira    129 504 Cerdeira
 Douro       287 566 185 Douro
